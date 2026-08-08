@@ -1,5 +1,80 @@
 # Changelog
 
+## 0.2.18
+
+### Changed
+
+- Bumped aho-corasick from 1.1.4 to 1.1.5.
+- Bumped anyhow from 1.0.102 to 1.0.104.
+- Bumped autocfg from 1.5.0 to 1.5.1.
+- Bumped bitflags from 2.13.0 to 2.13.1.
+- Bumped bumpalo from 3.20.2 to 3.20.3.
+- Bumped bytemuck from 1.25.0 to 1.25.2.
+- Bumped cc from 1.2.58 to 1.4.2.
+- Bumped cfg_aliases from 0.2.1 to 0.2.2.
+- Bumped clap from 4.6.1 to 4.6.6.
+- Bumped clap_builder from 4.6.0 to 4.6.6.
+- Bumped clap_derive from 4.6.1 to 4.6.4.
+- Bumped compact_str from 0.9.0 to 0.9.1.
+- Bumped crossbeam-deque from 0.8.6 to 0.8.7.
+- Bumped crossbeam-epoch from 0.9.18 to 0.9.20.
+- Bumped crossbeam-utils from 0.8.21 to 0.8.22.
+- Bumped darling from 0.23.0 to 0.24.0.
+- Bumped darling_core from 0.23.0 to 0.24.0.
+- Bumped darling_macro from 0.23.0 to 0.24.0.
+- Bumped either from 1.15.0 to 1.17.0.
+- Bumped fastrand from 2.3.0 to 2.5.0.
+- Bumped find-msvc-tools from 0.1.9 to 0.1.10.
+- Bumped getrandom from 0.4.2 to 0.4.3.
+- Bumped instability from 0.3.12 to 0.3.13.
+- Bumped js-sys from 0.3.92 to 0.3.104.
+- Bumped libc from 0.2.183 to 0.2.189.
+- Bumped libredox from 0.1.15 to 0.1.19.
+- Bumped line-clipping from 0.3.7 to 0.3.8.
+- Bumped log from 0.4.29 to 0.4.33.
+- Bumped lru from 0.18.0 to 0.18.2.
+- Bumped memchr from 2.8.0 to 2.8.3.
+- Bumped mio from 1.2.0 to 1.2.2.
+- Bumped num-conv from 0.2.1 to 0.2.2.
+- Bumped palette from 0.7.6 to 0.7.7.
+- Bumped palette_derive from 0.7.6 to 0.7.7.
+- Bumped pest from 2.8.6 to 2.8.8.
+- Bumped pest_derive from 2.8.6 to 2.8.8.
+- Bumped pest_generator from 2.8.6 to 2.8.8.
+- Bumped pest_meta from 2.8.6 to 2.8.8.
+- Bumped portable-atomic from 1.13.1 to 1.14.0.
+- Bumped proc-macro2 from 1.0.106 to 1.0.107.
+- Bumped quote from 1.0.45 to 1.0.47.
+- Bumped rayon from 1.11.0 to 1.12.0.
+- Bumped regex from 1.12.4 to 1.13.1.
+- Bumped regex-automata from 0.4.14 to 0.4.18.
+- Bumped rustversion from 1.0.22 to 1.0.23.
+- Bumped semver from 1.0.27 to 1.0.28.
+- Bumped serde from 1.0.228 to 1.0.229.
+- Bumped serde_core from 1.0.228 to 1.0.229.
+- Bumped serde_derive from 1.0.228 to 1.0.229.
+- Bumped serde_json from 1.0.149 to 1.0.151.
+- Bumped shlex from 1.3.0 to 2.0.1.
+- Bumped siphasher from 1.0.2 to 1.0.3.
+- Bumped smallvec from 1.15.1 to 1.15.2.
+- Bumped thiserror from 2.0.18 to 2.0.19.
+- Bumped thiserror-impl from 2.0.18 to 2.0.19.
+- Bumped time from 0.3.47 to 0.3.55.
+- Bumped time-core from 0.1.8 to 0.1.9.
+- Bumped typenum from 1.19.0 to 1.20.1.
+- Bumped unicode-segmentation from 1.13.2 to 1.13.3.
+- Bumped uuid from 1.23.0 to 1.24.0.
+- Bumped wasip2 from 1.0.2+wasi-0.2.9 to 1.0.4+wasi-0.2.12.
+- Bumped wasm-bindgen from 0.2.115 to 0.2.127.
+- Bumped wasm-bindgen-macro from 0.2.115 to 0.2.127.
+- Bumped wasm-bindgen-macro-support from 0.2.115 to 0.2.127.
+- Bumped wasm-bindgen-shared from 0.2.115 to 0.2.127.
+- Bumped web-sys from 0.3.92 to 0.3.104.
+- Bumped wit-bindgen from 0.51.0 to 0.57.1.
+- Bumped zerocopy from 0.8.48 to 0.8.56.
+- Bumped zerocopy-derive from 0.8.48 to 0.8.56.
+- Bumped zmij from 1.0.21 to 1.0.23.
+
 ## 0.2.17
 
 ### Added
